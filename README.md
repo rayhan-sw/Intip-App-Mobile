@@ -2,16 +2,28 @@
 
 Aplikasi mobile berbasis Flutter dengan integrasi Firebase Authentication dan Supabase untuk backend services.
 
-## 📋 Deskripsi
+### Anggota Kelompok
+
+1. Tengku Muhamad Afif Alghomidy (24060123140165)
+2. Rayhan Septian Wijaya (24060123140123)
+3. Rafi Althaf Hendiansyah (24060123140158)
+4. Zaky Musyaffa (24060123140132)
+5. Retno Eka Triatry (24060123140188)
+6. Syahla Sandiani (24060123130066)
+7. Syahreza Abror (24060123120053)
+8. Stephen Andrew Pakpahan (24060123140194)
+
+## Deskripsi
 
 Intip adalah aplikasi mobile yang dibangun menggunakan Flutter dengan fitur-fitur berikut:
+
 - Autentikasi pengguna menggunakan Firebase Authentication
 - Backend services menggunakan Supabase
 - Upload dan manajemen gambar menggunakan Image Picker
 - Penyimpanan data lokal menggunakan Shared Preferences
 - Multi-platform support (Android, iOS, Web, Windows, macOS, Linux)
 
-## 🚀 Teknologi yang Digunakan
+## Teknologi yang Digunakan
 
 - **Flutter** - Framework cross-platform untuk pengembangan aplikasi mobile
 - **Dart** - Bahasa pemrograman untuk Flutter (SDK ^3.10.0)
@@ -22,7 +34,7 @@ Intip adalah aplikasi mobile yang dibangun menggunakan Flutter dengan fitur-fitu
 - **Image Picker** - Library untuk memilih dan mengambil gambar dari perangkat
 - **Shared Preferences** - Penyimpanan data lokal key-value
 
-## 📦 Prasyarat
+## Prasyarat
 
 Sebelum memulai, pastikan Anda telah menginstall:
 
@@ -35,26 +47,30 @@ Sebelum memulai, pastikan Anda telah menginstall:
   - [IntelliJ IDEA](https://www.jetbrains.com/idea/)
 
 Untuk pengembangan platform spesifik:
+
 - **Android**: Android Studio dengan Android SDK
 - **iOS**: Xcode (hanya untuk macOS)
 - **Web**: Chrome browser
 - **Windows/macOS/Linux**: Flutter desktop support
 
-## 🔧 Instalasi
+## Instalasi
 
 1. Clone repository atau download project
 
 2. Install dependencies:
+
 ```bash
 flutter pub get
 ```
 
 3. Konfigurasi Firebase:
+
    - Buat project Firebase baru di [Firebase Console](https://console.firebase.google.com/)
    - Download file konfigurasi:
      - Android: `google-services.json` → letakkan di `android/app/`
      - iOS: `GoogleService-Info.plist` → letakkan di `ios/Runner/`
    - Generate `firebase_options.dart` dengan menjalankan:
+
    ```bash
    flutterfire configure
    ```
@@ -68,7 +84,7 @@ flutter pub get
    const String supabaseAnonKey = 'YOUR_SUPABASE_ANON_KEY';
    ```
 
-## 🏃 Menjalankan Aplikasi
+## Menjalankan Aplikasi
 
 ### Development Mode
 
@@ -127,7 +143,7 @@ flutter build macos
 flutter build linux
 ```
 
-## 📱 Struktur Project
+## Struktur Project
 
 ```
 intip/
@@ -154,7 +170,7 @@ intip/
 └── firebase.json                 # Konfigurasi Firebase
 ```
 
-## 🔐 Autentikasi
+## Autentikasi
 
 Aplikasi menggunakan Firebase Authentication untuk autentikasi pengguna. Fitur yang tersedia:
 
@@ -185,7 +201,7 @@ await AuthService.registerWithEmail(
 await AuthService.signOut();
 ```
 
-## 🗄️ Supabase Integration
+## Supabase Integration
 
 Aplikasi menggunakan Supabase untuk backend services. Pastikan untuk:
 
@@ -193,17 +209,19 @@ Aplikasi menggunakan Supabase untuk backend services. Pastikan untuk:
 2. Mengkonfigurasi database tables sesuai kebutuhan
 3. Mengupdate `supabase_config.dart` dengan kredensial project Anda
 
-## 📸 Image Picker
+## Image Picker
 
 Aplikasi menggunakan Image Picker untuk mengambil gambar dari:
+
 - Gallery/Photo Library
 - Camera
 
 Pastikan untuk menambahkan permission yang diperlukan di:
+
 - **Android**: `android/app/src/main/AndroidManifest.xml`
 - **iOS**: `ios/Runner/Info.plist`
 
-## 🛠️ Development
+## Development
 
 ### Menambahkan Dependencies Baru
 
@@ -231,7 +249,7 @@ flutter analyze
 flutter format .
 ```
 
-## 📚 Dokumentasi
+## Dokumentasi
 
 - [Flutter Documentation](https://flutter.dev/docs)
 - [Dart Documentation](https://dart.dev/guides)
@@ -239,9 +257,10 @@ flutter format .
 - [Supabase Flutter Documentation](https://supabase.com/docs/reference/dart/introduction)
 - [Image Picker Package](https://pub.dev/packages/image_picker)
 
-## 🔒 Security Notes
+## Security Notes
 
 ⚠️ **PENTING**: Jangan commit file-file berikut ke repository publik:
+
 - `firebase_options.dart` (jika berisi sensitive data)
 - `supabase_config.dart` (berisi API keys)
 - `google-services.json`
@@ -249,7 +268,7 @@ flutter format .
 
 Gunakan environment variables atau file konfigurasi yang di-ignore oleh Git.
 
-## 🤝 Kontribusi
+## Kontribusi
 
 1. Fork repository
 2. Buat feature branch (`git checkout -b feature/AmazingFeature`)
@@ -257,25 +276,28 @@ Gunakan environment variables atau file konfigurasi yang di-ignore oleh Git.
 4. Push ke branch (`git push origin feature/AmazingFeature`)
 5. Buat Pull Request
 
-## 📄 Lisensi
+## Lisensi
 
 Project ini untuk keperluan tugas mata kuliah Mobile Programming.
 
-## 👤 Author
+## Author
 
 Dibuat untuk tugas Mobile Programming.
 
-## 🐛 Troubleshooting
+## Troubleshooting
 
 ### Error: Firebase not initialized
+
 - Pastikan `firebase_options.dart` sudah di-generate dengan benar
 - Pastikan file `google-services.json` (Android) atau `GoogleService-Info.plist` (iOS) sudah ada
 
 ### Error: Supabase connection failed
+
 - Periksa URL dan anon key di `supabase_config.dart`
 - Pastikan project Supabase masih aktif
 
 ### Build error di Android/iOS
+
 - Jalankan `flutter clean`
 - Hapus folder `build/`
 - Jalankan `flutter pub get`
